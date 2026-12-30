@@ -21,9 +21,9 @@ Older projects, for education and authorised testing only.
  
 | Project | What it does |
 | --- | --- |
-| [admin-finder](https://github.com/the-c0d3r/admin-finder) ![Stars](https://img.shields.io/github/stars/the-c0d3r/admin-finder?style=flat&label=%E2%98%85) | Async admin panel finder built on asyncio and aiohttp |
-| [sqli-scanner](https://github.com/the-c0d3r/sqli-scanner) ![Stars](https://img.shields.io/github/stars/the-c0d3r/sqli-scanner?style=flat&label=%E2%98%85) | Multi-process SQL injection scanner for lists of URLs |
-| [buffer-overflow](https://github.com/the-c0d3r/buffer-overflow) ![Stars](https://img.shields.io/github/stars/the-c0d3r/buffer-overflow?style=flat&label=%E2%98%85) | Finds offsets and bad characters for simple buffer overflows. I used it in my OSCP exam |
+| [admin-finder](https://github.com/the-c0d3r/admin-finder) | Async admin panel finder built on asyncio and aiohttp |
+| [sqli-scanner](https://github.com/the-c0d3r/sqli-scanner) | Multi-process SQL injection scanner for lists of URLs |
+| [buffer-overflow](https://github.com/the-c0d3r/buffer-overflow) | Finds offsets and bad characters for simple buffer overflows. I used it in my OSCP exam |
  
 #### Writing
  
