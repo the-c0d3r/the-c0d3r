@@ -33,12 +33,8 @@ Older projects, for education and authorised testing only.
  
 #### Tools I use
  
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,bash,linux,nix,docker,kafka,neovim,obsidian,raspberrypi&theme=dark" alt="Python, C, C++, Bash, Linux, Nix, Docker, Kafka, Neovim, Obsidian, Raspberry Pi" />
-</a>
- 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,cmake,docker,kafka,py,raspberrypi,bash,neovim,linux&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=py,c,cpp,cmake,bash,linux,nix,docker,kafka,neovim,obsidian,raspberrypi&theme=dark" alt="Python, C, C++, CMake, Bash, Linux, Nix, Docker, Kafka, Neovim, Obsidian, Raspberry Pi" />
   </a>
 </p>
