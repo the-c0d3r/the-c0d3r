@@ -1,4 +1,6 @@
 ### Hi, I'm the-c0d3r 👋
+
+![Linux infrastructure, tooling, and linked knowledge](assets/banner.png)
  
 Software and infrastructure architect with a security background (OSCP, 2020). I've been writing software for about 10 years, mostly in Python and C on Linux.
  
