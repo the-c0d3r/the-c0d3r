@@ -27,9 +27,9 @@ Older projects, for education and authorised testing only.
  
 #### Writing
  
-- [How AI should be used](https://wiki.the-coder.dev/garden/posts/how-ai-should-be-used/)
-- [Pwning C programs with LD_PRELOAD](https://wiki.the-coder.dev/garden/posts/pwning-c-programs-with-ld-preload/)
-- [OSCP Journey](https://wiki.the-coder.dev/garden/posts/oscp-journey/)
+- [How AI should be used](https://the-coder.dev/garden/posts/how-ai-should-be-used/)
+- [Pwning C programs with LD_PRELOAD](https://the-coder.dev/garden/posts/pwning-c-programs-with-ld-preload/)
+- [OSCP Journey](https://the-coder.dev/garden/posts/oscp-journey/)
  
 #### Tools I use
  
